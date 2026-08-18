@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 ## Affectron: Emotional Speech Synthesis with Affective and Contextually Aligned Nonverbal Vocalizations
@@ -207,7 +209,7 @@ Training logs and checkpoints will be saved under `exp_root`.
 
 ---
 
-## 2. Inferece
+## 2. Inference
 
 ### Step 1) Create a manifest file
 
